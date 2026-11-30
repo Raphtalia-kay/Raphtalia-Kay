@@ -56,15 +56,6 @@ const kay = {
 
 <br/>
 
-### 📊 GitHub Stats
-
-<img src="https://github-readme-stats.vercel.app/api?username=Raphtalia-kay&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=F472B6&text_color=E2E8F0" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raphtalia-kay&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E2E8F0" width="41%" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Raphtalia-kay&bg_color=0D1117&color=A78BFA&line=F472B6&point=7DD3FC&hide_border=true" width="90%"/>
-
 <br/>
 
 *I build things. I teach things. Always learning. ✨*
