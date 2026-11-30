@@ -1,11 +1,9 @@
 <div align="center">
-
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Hey+there!+I'm+Kay+%F0%9F%91%8B;Full+Stack+Developer+%E2%9C%A8;ICT+Student+%40+Krirk+University;Open+to+co-op+opportunities!" alt="Typing SVG" />
 
 [![Portfolio](https://img.shields.io/badge/%F0%9F%8C%90%20Portfolio-A78BFA?style=for-the-badge&logoColor=white)](https://raphtaliakay.vercel.app/)
 [![Email](https://img.shields.io/badge/%F0%9F%93%AC%20Email-F472B6?style=for-the-badge&logoColor=white)](mailto:kaythadarsoe@gmail.com)
 [![Telegram](https://img.shields.io/badge/%F0%9F%92%AC%20Telegram-7DD3FC?style=for-the-badge&logoColor=white)](https://t.me/Raphtalia_k)
-
 </div>
 
 ```ts
@@ -21,10 +19,9 @@ const kay = {
 
 <div align="center">
 
-### 🛠️ Tech Stack
+**🛠️ Tech Stack**
 
 **Frontend**
-
 ![TypeScript](https://img.shields.io/badge/TypeScript-A78BFA?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-7DD3FC?style=flat-square&logo=react&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-F9A8D4?style=flat-square&logo=next.js&logoColor=white)
@@ -33,7 +30,6 @@ const kay = {
 ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-C4B5FD?style=flat-square&logo=shadcnui&logoColor=white)
 
 **Backend & AI**
-
 ![Express](https://img.shields.io/badge/Express-FCA5A5?style=flat-square&logo=express&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-93C5FD?style=flat-square&logo=postgresql&logoColor=white)
 ![Hono](https://img.shields.io/badge/Hono-FCD34D?style=flat-square&logo=hono&logoColor=white)
@@ -42,12 +38,10 @@ const kay = {
 ![LangGraph](https://img.shields.io/badge/LangGraph-C4B5FD?style=flat-square&logo=langchain&logoColor=white)
 
 **Tools**
-
 ![Git](https://img.shields.io/badge/Git-FCA5A5?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-C4B5FD?style=flat-square&logo=github-actions&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F9A8D4?style=flat-square&logo=figma&logoColor=white)
 ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-93C5FD?style=flat-square&logo=digitalocean&logoColor=white)
 
 *I build things. I teach things. Always learning. ✨*
-
 </div>
