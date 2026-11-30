@@ -2,15 +2,11 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Hey+there!+I'm+Kay+%F0%9F%91%8B;Full+Stack+Developer+%E2%9C%A8;ICT+Student+%40+Krirk+University;Open+to+co-op+opportunities!" alt="Typing SVG" />
 
-<br/>
-
 [![Portfolio](https://img.shields.io/badge/%F0%9F%8C%90%20Portfolio-A78BFA?style=for-the-badge&logoColor=white)](https://raphtaliakay.vercel.app/)
 [![Email](https://img.shields.io/badge/%F0%9F%93%AC%20Email-F472B6?style=for-the-badge&logoColor=white)](mailto:kaythadarsoe@gmail.com)
 [![Telegram](https://img.shields.io/badge/%F0%9F%92%AC%20Telegram-7DD3FC?style=for-the-badge&logoColor=white)](https://t.me/Raphtalia_k)
 
 </div>
-
-<br/>
 
 ```ts
 const kay = {
@@ -22,8 +18,6 @@ const kay = {
   seeking  : "Co-op in software or AI/ML engineering",
 };
 ```
-
-<br/>
 
 <div align="center">
 
@@ -53,10 +47,6 @@ const kay = {
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-C4B5FD?style=flat-square&logo=github-actions&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F9A8D4?style=flat-square&logo=figma&logoColor=white)
 ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-93C5FD?style=flat-square&logo=digitalocean&logoColor=white)
-
-<br/>
-
-<br/>
 
 *I build things. I teach things. Always learning. ✨*
 
