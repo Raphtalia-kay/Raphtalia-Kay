@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Hey+there!+I'm+Kay+%F0%9F%91%8B;Full+Stack+Developer+%E2%9C%A8;ICT+Student+%40+Krirk+University;Open+to+co-op+opportunities!" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=ffffff&center=true&vCenter=true&width=500&lines=Hey+there!+I'm+Kay+%F0%9F%91%8B;Full+Stack+Developer+%E2%9C%A8;ICT+Student+%40+Krirk+University;Open+to+co-op+opportunities!" alt="Typing SVG" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-6d6d6d?style=flat-square&logo=vercel&logoColor=white)](https://raphtaliakay.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-6d6d6d?style=flat-square&logo=gmail&logoColor=white)](mailto:kaythadarsoe@gmail.com)</div>
